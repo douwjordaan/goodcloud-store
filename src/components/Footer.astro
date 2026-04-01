@@ -7,7 +7,17 @@ const year = new Date().getFullYear();
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="logo">
-          <span class="logo-good">good</span><span class="logo-cloud">cloud</span><span class="logo-dot">.store</span>
+          <svg class="logo-star" width="24" height="24" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="star-grad-f" x1="0%" y1="50%" x2="100%" y2="50%">
+                <stop offset="0%" style="stop-color:#3b82f6" />
+                <stop offset="50%" style="stop-color:#7c3aed" />
+                <stop offset="100%" style="stop-color:#e6317f" />
+              </linearGradient>
+            </defs>
+            <path d="M50 0 C50 35, 35 50, 0 50 C35 50, 50 65, 50 100 C50 65, 65 50, 100 50 C65 50, 50 35, 50 0Z" fill="url(#star-grad-f)" />
+          </svg>
+          <span class="logo-text"><span class="logo-good">good</span><span class="logo-cloud">cloud.ai</span></span>
         </span>
         <p class="footer-tagline">AI-powered websites that work for you, not against you.</p>
       </div>
@@ -20,7 +30,7 @@ const year = new Date().getFullYear();
       <div class="footer-links">
         <h4>Connect</h4>
         <a href="https://goodcloud.ai" target="_blank" rel="noopener">GoodCloud.ai</a>
-        <a href="mailto:hello@goodcloud.store">hello@goodcloud.store</a>
+        <a href="mailto:hello@goodcloud.ai">hello@goodcloud.ai</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -43,13 +53,18 @@ const year = new Date().getFullYear();
   }
   .footer-brand { max-width: 360px; }
   .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo-star { flex-shrink: 0; }
+  .logo-text {
     font-size: 1.2rem;
     font-weight: 700;
     letter-spacing: -0.02em;
   }
   .logo-good { color: var(--gc-black); }
-  .logo-cloud { color: var(--gc-black); }
-  .logo-dot { color: var(--gc-grey-400); font-weight: 400; }
+  .logo-cloud { color: var(--gc-grey-400); font-weight: 400; }
   .footer-tagline {
     margin-top: 12px;
     font-size: 0.925rem;

@@ -10,7 +10,17 @@ const links = [
 <header>
   <nav class="container">
     <a href="/" class="logo">
-      <span class="logo-good">good</span><span class="logo-cloud">cloud</span><span class="logo-dot">.store</span>
+      <svg class="logo-star" width="28" height="28" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="star-grad-h" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" style="stop-color:#3b82f6" />
+            <stop offset="50%" style="stop-color:#7c3aed" />
+            <stop offset="100%" style="stop-color:#e6317f" />
+          </linearGradient>
+        </defs>
+        <path d="M50 0 C50 35, 35 50, 0 50 C35 50, 50 65, 50 100 C50 65, 65 50, 100 50 C65 50, 50 35, 50 0Z" fill="url(#star-grad-h)" />
+      </svg>
+      <span class="logo-text"><span class="logo-good">good</span><span class="logo-cloud">cloud.ai</span></span>
     </a>
     <div class="nav-links">
       {links.map(link => (
@@ -42,14 +52,21 @@ const links = [
     height: 72px;
   }
   .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .logo-star {
+    flex-shrink: 0;
+  }
+  .logo-text {
     font-size: 1.3rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    text-decoration: none;
   }
   .logo-good { color: var(--gc-black); }
-  .logo-cloud { color: var(--gc-black); }
-  .logo-dot { color: var(--gc-grey-400); font-weight: 400; }
+  .logo-cloud { color: var(--gc-grey-400); font-weight: 400; }
   .nav-links {
     display: flex;
     align-items: center;
