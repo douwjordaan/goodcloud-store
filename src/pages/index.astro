@@ -1,0 +1,178 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="AI-Native Websites">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="badge badge-gold">Agent-Native Websites</span>
+      <h1 class="mt-3">Your website should<br />work <em>with</em> AI,<br />not against it.</h1>
+      <p class="hero-sub mt-3">
+        We rebuild marketing websites into fast, clean, AI-readable sites.
+        Same design. Zero complexity. Hosting near $0. Pages that load in under a second.
+      </p>
+      <div class="hero-actions mt-4">
+        <a href="/contact" class="btn btn-primary">Start your migration</a>
+        <a href="/services" class="btn btn-outline">See how it works</a>
+      </div>
+      <div class="hero-stats mt-6">
+        <div class="stat">
+          <span class="stat-number">&lt;1s</span>
+          <span class="stat-label">Page load</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">90%</span>
+          <span class="stat-label">Cost reduction</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">95+</span>
+          <span class="stat-label">PageSpeed score</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">$0</span>
+          <span class="stat-label">Plugin fees</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section>
+    <div class="container">
+      <span class="badge badge-gold">The Problem</span>
+      <h2 class="mt-3">WordPress was built for humans.<br />AI needs something different.</h2>
+      <div class="grid-2 mt-4">
+        <div>
+          <p>
+            The average WordPress site runs 20-30 plugins, each maintained by a different team.
+            Content is locked in a database. Pages render through layers of PHP, themes, and page builders
+            that no AI tool can reliably read or modify.
+          </p>
+          <p class="mt-2">
+            The system that was supposed to simplify your website now <em>is</em> the complexity.
+            And it's actively resistant to the AI workflows everyone is adopting.
+          </p>
+        </div>
+        <div class="code-block">
+          <span class="comment"># WordPress: 17 pending updates</span><br />
+          <span class="comment"># 30 plugins, 42% miss security patches</span><br />
+          <span class="comment"># Content trapped in MySQL database</span><br />
+          <span class="comment"># AI tools can't read or edit it</span><br /><br />
+          <span class="keyword">vs.</span><br /><br />
+          <span class="comment"># Agent-native site:</span><br />
+          <span class="string">content/blog/my-post.mdx</span><br />
+          <span class="comment"># Plain text. AI reads it. You edit it.</span><br />
+          <span class="comment"># Zero plugins. Zero database.</span><br />
+          <span class="comment"># Deploy in seconds.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How -->
+  <section>
+    <div class="container">
+      <span class="badge badge-gold">The Stack</span>
+      <h2 class="mt-3">Three moving parts. That's it.</h2>
+      <div class="grid-3 mt-4">
+        <div class="card">
+          <h3>Content</h3>
+          <p class="mt-2">
+            Plain MDX files in a Git repository. No database.
+            Any AI tool can read them. Any editor can find them.
+            Version-controlled, backed up, and completely transparent.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Pages</h3>
+          <p class="mt-2">
+            Built with Astro — a static site generator that outputs plain HTML.
+            Ships zero JavaScript unless a component specifically needs it.
+            Fast because there's nothing extra on the page.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Hosting</h3>
+          <p class="mt-2">
+            Cloudflare Pages serves your site from a global edge network.
+            Media lives in Cloudflare R2 with no download fees.
+            The whole thing costs close to nothing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Ready to ditch the complexity?</h2>
+      <p class="mt-2" style="margin-left:auto;margin-right:auto;">
+        We handle the entire migration. Your visitors see the same site — or better.
+        The complexity is what gets removed.
+      </p>
+      <a href="/contact" class="btn btn-primary mt-4">Talk to us</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    padding-top: 140px;
+    padding-bottom: 80px;
+    border-bottom: none;
+  }
+  .hero h1 {
+    max-width: 700px;
+  }
+  .hero h1 em {
+    background: var(--gc-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-style: normal;
+  }
+  .hero-sub {
+    font-size: 1.15rem;
+    max-width: 560px;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+    padding-top: 48px;
+    border-top: 1px solid var(--gc-border);
+  }
+  .stat {
+    display: flex;
+    flex-direction: column;
+  }
+  .stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gc-purple);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--gc-grey-400);
+    margin-top: 4px;
+  }
+  .cta-section {
+    background: var(--gc-bg-soft);
+    border-radius: 0;
+  }
+  .cta-section p {
+    font-size: 1.1rem;
+  }
+  @media (max-width: 768px) {
+    .hero { padding-top: 110px; }
+    .hero-stats { gap: 32px; }
+  }
+</style>

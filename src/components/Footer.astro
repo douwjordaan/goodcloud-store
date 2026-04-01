@@ -1,0 +1,91 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">
+          <span class="logo-good">good</span><span class="logo-cloud">cloud</span><span class="logo-dot">.store</span>
+        </span>
+        <p class="footer-tagline">AI-powered websites that work for you, not against you.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <a href="https://goodcloud.ai" target="_blank" rel="noopener">GoodCloud.ai</a>
+        <a href="mailto:hello@goodcloud.store">hello@goodcloud.store</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {year} GoodCloud. All rights reserved. Good Things Always.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    border-top: 1px solid var(--gc-border);
+    padding: 64px 0 32px;
+    margin-top: 0;
+    background: var(--gc-bg-soft);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+  }
+  .footer-brand { max-width: 360px; }
+  .logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .logo-good { color: var(--gc-black); }
+  .logo-cloud { color: var(--gc-black); }
+  .logo-dot { color: var(--gc-grey-400); font-weight: 400; }
+  .footer-tagline {
+    margin-top: 12px;
+    font-size: 0.925rem;
+    color: var(--gc-text-muted);
+  }
+  .footer-links h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gc-text-muted);
+    margin-bottom: 16px;
+  }
+  .footer-links a {
+    display: block;
+    color: var(--gc-text-secondary);
+    font-size: 0.925rem;
+    margin-bottom: 10px;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover {
+    color: var(--gc-purple);
+  }
+  .footer-bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--gc-border);
+  }
+  .footer-bottom p {
+    font-size: 0.825rem;
+    color: var(--gc-text-muted);
+  }
+  @media (max-width: 768px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+</style>
