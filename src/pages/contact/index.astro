@@ -1,5 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';
+import Base from '../../layouts/Base.astro';
 ---
 
 <Base title="Contact" description="Get in touch with GoodCloud about migrating your website to an AI-native stack.">
@@ -18,7 +18,7 @@ import Base from '../layouts/Base.astro';
   <section>
     <div class="container">
       <div class="contact-grid">
-        <form class="contact-form" name="contact" action="https://formsubmit.co/hello@goodcloud.ai" method="POST">
+        <form class="contact-form" name="contact" action="/api/contact" method="POST">
           <div class="form-row">
             <div class="form-group">
               <label for="name">Your name</label>
